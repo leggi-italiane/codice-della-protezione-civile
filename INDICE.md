@@ -57,6 +57,7 @@
 - [Art. 44.](art-044.md)
 - [Art. 45.](art-045.md)
 - [Art. 46.](art-046.md)
+- [Art. 46-bis. · (Procedure di protezione civile).](art-046-bis.md)
 - [Capo VII Norme transitorie, di coordinamento e finali](altro/chp_X.md)
 - [Art. 47. · Coordinamento dei riferimenti normativi](art-047.md)
 - [Art. 48. · Abrogazioni](art-048.md)
