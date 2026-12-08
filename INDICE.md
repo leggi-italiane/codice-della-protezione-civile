@@ -53,6 +53,8 @@
 - [Art. 41.](art-041.md)
 - [Art. 42.](art-042.md)
 - [Capo VI Misure e strumenti organizzativi e finanziari per la realizzazione delle attivita' di protezione civile](altro/chp_IX.md)
+- [Art. 42-bis.](art-042-bis.md)
+- [Art. 42-ter.](art-042-ter.md)
 - [Art. 43.](art-043.md)
 - [Art. 44.](art-044.md)
 - [Art. 45.](art-045.md)
